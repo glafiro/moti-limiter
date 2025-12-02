@@ -1,0 +1,2 @@
+C:\ST\STM32CubeCLT_1.19.0\CMake\bin\cmake.EXE --build c:/home/moti-channel-strip/build --config Debug --target MotiChannelStrip_VST3 -j 4 --
+C:\Libs\JUCE\extras\AudioPluginHost\Builds\VisualStudio2022\x64\Debug\App\AudioPluginHost.exe

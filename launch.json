@@ -1,0 +1,14 @@
+{
+    "version": "0.1.0",
+    "configurations": [
+        {
+            "name": "Debug in JUCE AudioPluginHost",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "C:/Libs/JUCE/extras/AudioPluginHost/Builds/VisualStudio2022/x64/Debug/App/AudioPluginHost.exe",
+            "cwd": "${workspaceFolder}",
+            "args": ["C:/path/to/mySession.filtergraph"],
+            "preLaunchTask": "build VST3 Debug"
+        }
+    ]
+}
